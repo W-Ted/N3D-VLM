@@ -12,8 +12,8 @@ Accurate Spatial Reasoning in Vision-Language Models</strong></h1>
     <br>
     <a href="https://openreview.net/profile?id=~Zhenpeng_Huang1">Zhenpeng Huang</a><sup>2,5</sup>,
     <a href="https://raymond-myu.github.io/">Meng Yu</a><sup>2</sup>,
-    <a href="https://www.danxurgb.net/">Dan Xu</a><sup>1✉️</sup>,
-    <a href="https://sites.google.com/view/dongyu888/">Dong Yu</a><sup>2</sup>
+    <a href="https://sites.google.com/view/dongyu888/">Dong Yu</a><sup>2</sup>,
+    <a href="https://www.danxurgb.net/">Dan Xu</a><sup>1✉️</sup>
     <br>
     <sup>1</sup>HKUST,
     <sup>2</sup>Tencent AI Lab,
@@ -110,11 +110,11 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENS
 ## Citation
 
 ```BibTeX
-@article{wang2025n3d,
-    title={N3D-VLM: Native 3D Grounding Enables Accurate Spatial Reasoning in Vision-Language Models},
-    author={Wang, Yuxin and Ke, Lei and Zhang, Boqiang and Qu, Tianyuan and Yu, Hanxun and Huang, Zhenpeng and Yu, Meng and Xu, Dan and Yu, Dong},
-    journal={arXiv preprint arXiv:2512.16561},
-    year={2025}
+@inproceedings{wang2027n3d,
+    title={{N3D-VLM}: Native 3D Grounding Enables Accurate Spatial Reasoning in Vision-Language Models},
+    author={Wang, Yuxin and Ke, Lei and Zhang, Boqiang and Qu, Tianyuan and Yu, Hanxun and Huang, Zhenpeng and Yu, Meng and Yu, Dong and Xu, Dan},
+    booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+    year={2027}
 }
 ```
 
